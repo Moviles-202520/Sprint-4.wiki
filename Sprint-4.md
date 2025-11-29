@@ -127,4 +127,12 @@ Excessive network data consumption
 Wasted CPU cycles re-downloading same images
 
 Profiling BEFORE Optimization 1
+
 Metrics:
+CPU time (newscard): 14.81 ms
+Duration: 18.95 s
+Network I/O: High (images downloaded repeatedly)
+
+<img width="969" height="502" alt="imagen" src="https://github.com/user-attachments/assets/4a4404a6-2844-4226-bcf4-e8ebeee14e1c" />
+<img width="921" height="469" alt="imagen" src="https://github.com/user-attachments/assets/d68d3aab-c182-47f1-92a4-7ae64cde8acf" />
+<img width="617" height="811" alt="imagen" src="https://github.com/user-attachments/assets/f12f306a-ece6-4869-aac6-079a24259a3d" />
