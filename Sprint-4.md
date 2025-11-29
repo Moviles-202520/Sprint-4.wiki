@@ -163,4 +163,50 @@ Network I/O: Reduced (images loaded from cache)
 
 After implementing micro-optimizations, CPU time decreased by 8.1% (14.81ms → 13.61ms) and overall duration improved by 12.6% (18.95s → 16.56s). Images now load from memory and disk cache instead of the network, delivering smoother scrolling with crossfade transitions. These changes align with Chapter 6 recommendations: leveraging caching to avoid missed opportunities, preventing main-thread blocking by eliminating network I/O during rendering, and reducing redundant downloads. The benefits include faster image loading, improved user experience through seamless scrolling, lower data consumption, and enhanced scalability for larger news feeds.
 
+## Optimization 2: LazyColumn contentType Parameter
+
+Problem Analysis:
+Performance Point of Failure: LazyColumn without content type specification leads to inefficient composable recycling.
+
+Impact:
+Compose cannot optimize item reuse during scroll
+More recompositions than necessary
+Increased memory allocations
+Degraded performance with long lists
+
+## Profiling BEFORE Optimization 2 (After Optimization 1)
+
+Metrics:
+CPU time (newscard): 13.61 ms
+Duration: 16.56 s
+Recompositions: Not optimally recycled
+
+## Implementation:
+Strategy: Micro-optimization + Memory management (from course material Chapter 6)
+Code BEFORE:
+
+<img width="835" height="510" alt="imagen" src="https://github.com/user-attachments/assets/a8cacd15-100e-4322-82d9-75b1adfc31b8" />
+
+Code AFTER:
+
+<img width="792" height="609" alt="imagen" src="https://github.com/user-attachments/assets/91542481-9938-4508-8c7a-695c4a276ba1" />
+
+### What Changed:
+
+Added contentType = { "NewsCard" } parameter
+Informs Compose that all items share the same layout structure
+Enables more efficient composable recycling
+
+### Profiling AFTER Optimization 2 (Both Optimizations Applied):
+
+Metrics:
+CPU time (newscard): 11.97 ms
+Duration: 14.42 s
+Recompositions: Optimized with better recycling
+
+<img width="921" height="424" alt="imagen" src="https://github.com/user-attachments/assets/f66b5e6e-9802-4430-a624-cb7ece088877" />
+<img width="921" height="423" alt="imagen" src="https://github.com/user-attachments/assets/ae7bcc2c-d953-43ab-8089-19a4521d5a4b" />
+
+After further optimization, CPU time dropped by 12.0% (13.61ms → 11.97ms) and overall duration improved by 12.9% (16.56s → 14.42s). We enhanced composable reuse during scrolling and minimized unnecessary recompositions, following Chapter 6 guidelines: avoiding creation of redundant objects, using memory-friendly data structures, and optimizing list rendering with LazyColumn. These improvements deliver more efficient composable recycling, reduce memory allocations, improve scalability for large lists, and ensure smoother scrolling with fewer dropped frames.
+
 
