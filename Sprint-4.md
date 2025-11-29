@@ -126,7 +126,7 @@ Poor user experience with delayed image rendering
 Excessive network data consumption
 Wasted CPU cycles re-downloading same images
 
-Profiling BEFORE Optimization 1
+### Profiling BEFORE Optimization 1
 
 Metrics:
 CPU time (newscard): 14.81 ms
@@ -145,4 +145,20 @@ Network I/O: High (images downloaded repeatedly)
 ### Code AFTER:
 
 <img width="799" height="748" alt="imagen" src="https://github.com/user-attachments/assets/78105594-6788-4210-b2b5-0ca63e0f2738" />
+
+### Important Imports:
+
+<img width="568" height="94" alt="imagen" src="https://github.com/user-attachments/assets/fc295500-7b11-43f0-acc9-97fd597a6bb2" />
+
+### Profiling AFTER Optimization 1
+
+Metrics:
+CPU time (newscard): 13.61 ms
+Duration: 16.56 s
+Network I/O: Reduced (images loaded from cache)
+
+<img width="921" height="389" alt="imagen" src="https://github.com/user-attachments/assets/3791b198-cdbe-4d62-a614-63bb028906de" />
+<img width="921" height="603" alt="imagen" src="https://github.com/user-attachments/assets/bdd2a775-5c59-4483-8b33-31e62a3ad53c" />
+<img width="921" height="392" alt="imagen" src="https://github.com/user-attachments/assets/cfa6581e-448c-4453-863e-06d4abafa03d" />
+
 
