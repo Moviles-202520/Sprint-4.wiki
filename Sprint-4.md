@@ -83,7 +83,8 @@ In essence: news comprehension powered by the community—not imposed by the sys
 (Metric: avg rating per source_domain + category)
 
 # Micro-Optimizations - Sprint 4:
-Baseline Performance (Before Any Optimization)
+
+## Baseline Performance (Before Any Optimization)
 Profiling Setup
 
 Device: Medium Phone API 36 (Emulator)
@@ -98,7 +99,7 @@ Active threads: 32
 Main thread time: 9.26 ms
 
 
-Performance Points of Failure Identified
+## Performance Points of Failure Identified
 
 1.Image Loading Without Cache
 
@@ -115,7 +116,7 @@ Compose cannot efficiently recycle composables
 Unnecessary recompositions during scroll
 Excessive object creation
 
-Optimization 1: AsyncImage with Cache Policy
+## Optimization 1: AsyncImage with Cache Policy
 Problem Analysis
 Performance Point of Failure: Repeated image loading from network during scroll operations.
 Impact:
