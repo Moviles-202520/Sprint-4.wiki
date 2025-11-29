@@ -202,6 +202,8 @@ Implemented by Milton Mesa:
 * Session Persistence: if the user is logged in successfully and then closes the app, the session is restored when he opens it again, unless he explicitly chooses to log out. This feature implements local storage via shared preferences to store the credentials of the user and log in automatically.
 
 # 4. Views implementation:
+Several views were implemented on this sprint, namely:
+
 
 # 5. Business Questions:
 
