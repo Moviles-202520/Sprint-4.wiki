@@ -35,41 +35,6 @@ In essence: news comprehension powered by the community—not imposed by the sys
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# 5. Business Questions:
-
-- H.1 BQ1: Can users make their experience more comfortable by customizing the app appearance?
-(Metric: % users with dark_mode enabled)
-
-- H.2 BQ2: Can users contribute content to the community by submitting news or web content found online?
- (Metric: number of news_items created by users per week)
-
-- H.3 BQ3: Can the content shown on the home page be personalized for the user? 
-(Metric: share of home impressions coming from users' favorite categories)
-
-- H.4 BQ4: Are users aware of the actions they performed to evaluate their behavior in the app? 
-(Metric: events per user — ratings, comments, reads)
-
-- H.5 BQ5: Which source/platform (e.g., X, Instagram, Facebook) or newspaper do users feel least satisfied with, by category? 
-(Metric: avg rating per source_domain + category)
-
 # 2. Micro-Optimizations - Sprint 4:
 
 ## Baseline Performance (Before Any Optimization)
@@ -231,6 +196,31 @@ Implemented by Samuel Ramírez:
 * Constraints in the comment section: Per new, a user can only make one comment.
 * Post an Article: When the user is navigating through the news feed a floating button is presented. That button pops up a window for the user to post an article or news that the user has found online.
 * BQ: #2 Can users contribute content to the community by submitting news or web content found online?
+
+Implemented by Milton Mesa:
+* URL/QR sharing feature: an user can click on a "share" button that redirects to a view of a QR code of the news item's URL. This feature involves caching strategy for storing the QR locally and retrieving it when the connection is lost.
+* Session Persistence: if the user is logged in successfully and then closes the app, the session is restored when he opens it again, unless he explicitly chooses to log out. This feature implements local storage via shared preferences to store the credentials of the user and log in automatically.
+
+# 4. Views implementation:
+
+# 5. Business Questions:
+
+- H.1 BQ1: Can users make their experience more comfortable by customizing the app appearance?
+(Metric: % users with dark_mode enabled)
+
+- H.2 BQ2: Can users contribute content to the community by submitting news or web content found online?
+ (Metric: number of news_items created by users per week)
+
+- H.3 BQ3: Can the content shown on the home page be personalized for the user? 
+(Metric: share of home impressions coming from users' favorite categories)
+
+- H.4 BQ4: Are users aware of the actions they performed to evaluate their behavior in the app? 
+(Metric: events per user — ratings, comments, reads)
+
+- H.5 BQ5: Which source/platform (e.g., X, Instagram, Facebook) or newspaper do users feel least satisfied with, by category? 
+(Metric: avg rating per source_domain + category)
+
+
 
 
 ## Ethics Video:
