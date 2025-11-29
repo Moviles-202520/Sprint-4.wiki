@@ -200,6 +200,7 @@ Implemented by Samuel Ramírez:
 Implemented by Milton Mesa:
 * URL/QR sharing feature: an user can click on a "share" button that redirects to a view of a QR code of the news item's URL. This feature involves caching strategy for storing the QR locally and retrieving it when the connection is lost.
 * Session Persistence: if the user is logged in successfully and then closes the app, the session is restored when he opens it again, unless he explicitly chooses to log out. This feature implements local storage via shared preferences to store the credentials of the user and log in automatically.
+* BQ: #3 Can the content shown on the home page be personalized for the user? 
 
 # 4. Views implementation:
 Several views were implemented on this sprint, namely:
