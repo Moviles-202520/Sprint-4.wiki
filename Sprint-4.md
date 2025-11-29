@@ -216,10 +216,10 @@ After further optimization, CPU time dropped by 12.0% (13.61ms → 11.97ms) and 
 
 Implemented by Jose Botello:
 
-Dark Mode: Now the user can go to the profile scrren, go to settings and select the darkmode.
-Categorization: The user can select the category of the news that wants to check.
-Searchbar: The user can write something on the searchbar. If it has matches with a news article, the article will show up. Otherwise will get a banner stating that there are no matches with the search.
-History: Now, on the profile screen, the user can check the history of the news that have read. Has a timestamp so the user can check when he read the new. Can delete the history if he wants to.
-Bookmarks: Now the user can save the news that likes the most! On the profile screen can check the news that have saved in the bookmarks. Can access back to them and delete his bookmarks too.
-Micro Optimization: Better optimization. Explained above
-BQ: #1 Can users make their experience more comfortable by customizing the app appearance?
+* Dark Mode: Now the user can go to the profile scrren, go to settings and select the darkmode.
+* Categorization: The user can select the category of the news that wants to check.
+* Searchbar: The user can write something on the searchbar. If it has matches with a news article, the article will show up. Otherwise will get a banner stating that there are no matches with the search.
+* History: Now, on the profile screen, the user can check the history of the news that have read. Has a timestamp so the user can check when he read the new. Can delete the history if he wants to.
+* Bookmarks: Now the user can save the news that likes the most! On the profile screen can check the news that have saved in the bookmarks. Can access back to them and delete his bookmarks too.
+* Micro Optimization: Better optimization. Explained above
+* BQ: #1 Can users make their experience more comfortable by customizing the app appearance?
