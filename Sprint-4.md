@@ -203,6 +203,20 @@ Implemented by Milton Mesa:
 
 # 4. Views implementation:
 Several views were implemented on this sprint, namely:
+* Create a new post view:
+<img width="369" height="825" alt="image" src="https://github.com/user-attachments/assets/94739323-9504-40d4-9468-80150c3a2e37" />
+
+* Bookmarks:
+<img width="364" height="798" alt="image" src="https://github.com/user-attachments/assets/72cbddd3-3161-4143-ac3d-6c7419d91288" />
+
+* History: 
+<img width="375" height="823" alt="image" src="https://github.com/user-attachments/assets/b2cfe2af-126a-4c6b-8f72-2b8135059c78" />
+
+* User settings:
+<img width="404" height="816" alt="image" src="https://github.com/user-attachments/assets/3ebda722-46cc-430a-8187-f28937dcebdc" />
+
+* Share QR/URL:
+<img width="370" height="824" alt="image" src="https://github.com/user-attachments/assets/ed77f086-f496-47d1-9ada-52830e57f58c" />
 
 
 # 5. Business Questions:
