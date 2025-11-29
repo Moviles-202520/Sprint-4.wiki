@@ -241,3 +241,4 @@ Several views were implemented on this sprint, namely:
 
 
 ## Ethics Video:
+[Ethics Video](https://youtu.be/Dy7PTdgmR0k)
