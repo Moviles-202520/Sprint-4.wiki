@@ -161,4 +161,6 @@ Network I/O: Reduced (images loaded from cache)
 <img width="921" height="603" alt="imagen" src="https://github.com/user-attachments/assets/bdd2a775-5c59-4483-8b33-31e62a3ad53c" />
 <img width="921" height="392" alt="imagen" src="https://github.com/user-attachments/assets/cfa6581e-448c-4453-863e-06d4abafa03d" />
 
+After implementing micro-optimizations, CPU time decreased by 8.1% (14.81ms → 13.61ms) and overall duration improved by 12.6% (18.95s → 16.56s). Images now load from memory and disk cache instead of the network, delivering smoother scrolling with crossfade transitions. These changes align with Chapter 6 recommendations: leveraging caching to avoid missed opportunities, preventing main-thread blocking by eliminating network I/O during rendering, and reducing redundant downloads. The benefits include faster image loading, improved user experience through seamless scrolling, lower data consumption, and enhanced scalability for larger news feeds.
+
 
