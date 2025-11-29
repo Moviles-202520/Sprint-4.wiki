@@ -81,3 +81,49 @@ In essence: news comprehension powered by the community—not imposed by the sys
 
 - H.5 BQ5: Which source/platform (e.g., X, Instagram, Facebook) or newspaper do users feel least satisfied with, by category? 
 (Metric: avg rating per source_domain + category)
+
+# Micro-Optimizations - Sprint 4:
+Baseline Performance (Before Any Optimization)
+Profiling Setup
+
+Device: Medium Phone API 36 (Emulator)
+Profiling Method: Find CPU Hotspots (Callstack Sample)
+Test Scenario: Scroll down and up in NewsFeedScreen for approximately 19 seconds
+Filter Applied: "newscard" to focus on our composable
+
+Baseline Metrics:
+Total CPU time (newscard filtered): 14.81 ms
+Wall clock duration: 18.95 s
+Active threads: 32
+Main thread time: 9.26 ms
+
+
+Performance Points of Failure Identified
+
+1.Image Loading Without Cache
+
+Images downloaded from network on every scroll
+No memory or disk cache policy
+Blocking main thread waiting for network I/O
+Excessive data consumption
+
+
+2.Inefficient LazyColumn Item Recycling
+
+No content type specification
+Compose cannot efficiently recycle composables
+Unnecessary recompositions during scroll
+Excessive object creation
+
+Optimization 1: AsyncImage with Cache Policy
+Problem Analysis
+Performance Point of Failure: Repeated image loading from network during scroll operations.
+Impact:
+
+Main thread blocking while waiting for image downloads
+Poor user experience with delayed image rendering
+Excessive network data consumption
+Wasted CPU cycles re-downloading same images
+
+Profiling BEFORE Optimization 1
+Metrics:
