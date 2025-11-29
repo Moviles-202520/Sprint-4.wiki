@@ -225,9 +225,12 @@ Implemented by Jose Botello:
 * Micro Optimization: Better optimization. Explained above
 * BQ: #1 Can users make their experience more comfortable by customizing the app appearance?
 
+Implemented by Samuel Ramírez:
 
-
-
+* Fixed the register functionality: Before when a user registered, the application would not assign you a different user_id.
+* Constraints in the comment section: Per new, a user can only make one comment.
+* Post an Article: When the user is navigating through the news feed a floating button is presented. That button pops up a window for the user to post an article or news that the user has found online.
+* BQ: #2 Can users contribute content to the community by submitting news or web content found online?
 
 
 ## Ethics Video:
