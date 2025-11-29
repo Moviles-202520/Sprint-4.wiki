@@ -101,7 +101,7 @@ Main thread time: 9.26 ms
 
 ## Performance Points of Failure Identified
 
-1.Image Loading Without Cache
+### 1.Image Loading Without Cache
 
 Images downloaded from network on every scroll
 No memory or disk cache policy
@@ -109,7 +109,7 @@ Blocking main thread waiting for network I/O
 Excessive data consumption
 
 
-2.Inefficient LazyColumn Item Recycling
+### 2.Inefficient LazyColumn Item Recycling
 
 No content type specification
 Compose cannot efficiently recycle composables
