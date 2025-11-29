@@ -136,3 +136,13 @@ Network I/O: High (images downloaded repeatedly)
 <img width="969" height="502" alt="imagen" src="https://github.com/user-attachments/assets/4a4404a6-2844-4226-bcf4-e8ebeee14e1c" />
 <img width="921" height="469" alt="imagen" src="https://github.com/user-attachments/assets/d68d3aab-c182-47f1-92a4-7ae64cde8acf" />
 <img width="617" height="811" alt="imagen" src="https://github.com/user-attachments/assets/f12f306a-ece6-4869-aac6-079a24259a3d" />
+
+### Code BEFORE:
+
+<img width="642" height="609" alt="imagen" src="https://github.com/user-attachments/assets/82ac7161-ce41-4e8f-b6b1-ec5352a91fe3" />
+
+
+### Code AFTER:
+
+<img width="799" height="748" alt="imagen" src="https://github.com/user-attachments/assets/78105594-6788-4210-b2b5-0ca63e0f2738" />
+
