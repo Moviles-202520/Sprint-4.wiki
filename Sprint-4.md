@@ -64,3 +64,20 @@ Through interactive features, offline-first architecture, caching strategies, an
 - Trust and transparency shape the entire experience
 
 In essence: news comprehension powered by the community—not imposed by the system.
+
+### Business Questions:
+
+- H.1 BQ1: Can users make their experience more comfortable by customizing the app appearance?
+(Metric: % users with dark_mode enabled)
+
+- H.2 BQ2: Can users contribute content to the community by submitting news or web content found online?
+ (Metric: number of news_items created by users per week)
+
+- H.3 BQ3: Can the content shown on the home page be personalized for the user? 
+(Metric: share of home impressions coming from users' favorite categories)
+
+- H.4 BQ4: Are users aware of the actions they performed to evaluate their behavior in the app? 
+(Metric: events per user — ratings, comments, reads)
+
+- H.5 BQ5: Which source/platform (e.g., X, Instagram, Facebook) or newspaper do users feel least satisfied with, by category? 
+(Metric: avg rating per source_domain + category)
