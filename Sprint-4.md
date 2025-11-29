@@ -1,10 +1,8 @@
-# Value Proposition
+# 1. Value Proposition
 
 Our application addresses a core problem in modern digital news consumption: users often face polarized content, opaque ranking systems, and credibility assessments imposed by external algorithms or editorial teams. These systems limit user agency and may distort how information is interpreted.
 
 Our value proposition is to democratize news interpretation by empowering users to collaboratively evaluate, rate, and understand information. Users become active participants—rather than passive recipients—in shaping how news articles gain relevance and credibility within the platform.
-
-## User-Driven Interpretation of Information
 
 Unlike traditional platforms where rankings and credibility scores are predetermined, our app enables users to:
 
@@ -14,34 +12,6 @@ Unlike traditional platforms where rankings and credibility scores are predeterm
 
 This approach creates a transparent, community-generated ecosystem of information, where the value of content emerges from collective perception rather than imposed algorithms.
 
-## Implemented Features Supporting the Value
-
-The following app features reinforce our core value proposition:
-
-- Notification Center: Keeps users engaged with updates on ratings, reactions, and discussions.
-- Create News: Allows users to introduce their own articles, fostering diverse perspectives.
-- Bookmarks and History: Help users track important content and revisit past reading.
-- URL Sharing: Encourages collaborative knowledge exchange.
-- Search Engine with Caching: Provides fast access to topics and offline usability.
-- Night Mode: Improves comfort and long-term engagement.
-- Persistent Session: Ensures seamless and continuous access to the platform.
-
-These features support an environment built on continuous interaction and user-driven evaluation.
-
-## Data-Driven Community Insights
-
-Through the implemented Business Questions, the app generates meaningful, non-intrusive insights, including:
-
-- Engagement levels per category
-- Bias comparisons between individual users and the community
-- Source reliability trends
-- Conversion rate of shared articles
-- Correlation between engagement and perceived accuracy
-
-These insights increase transparency and help users understand how the community interprets information.
-
-## Revenue Model Aligned With User Trust
-
 The revenue model aligns with privacy and the platform’s mission:
 
 - Premium access to community analytics
@@ -50,8 +20,6 @@ The revenue model aligns with privacy and the platform’s mission:
 - Optional creator tools for users who publish news content
 
 This approach avoids exploiting personal data and maintains user trust.
-
-## Final Value Proposition Summary
 
 Our app transforms news consumption into a collaborative, transparent, and community-driven process.
 
@@ -65,7 +33,27 @@ Through interactive features, offline-first architecture, caching strategies, an
 
 In essence: news comprehension powered by the community—not imposed by the system.
 
-### Business Questions:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 5. Business Questions:
 
 - H.1 BQ1: Can users make their experience more comfortable by customizing the app appearance?
 (Metric: % users with dark_mode enabled)
@@ -82,7 +70,7 @@ In essence: news comprehension powered by the community—not imposed by the sys
 - H.5 BQ5: Which source/platform (e.g., X, Instagram, Facebook) or newspaper do users feel least satisfied with, by category? 
 (Metric: avg rating per source_domain + category)
 
-# Micro-Optimizations - Sprint 4:
+# 2. Micro-Optimizations - Sprint 4:
 
 ## Baseline Performance (Before Any Optimization)
 Profiling Setup
@@ -210,7 +198,20 @@ Recompositions: Optimized with better recycling
 After further optimization, CPU time dropped by 12.0% (13.61ms → 11.97ms) and overall duration improved by 12.9% (16.56s → 14.42s). We enhanced composable reuse during scrolling and minimized unnecessary recompositions, following Chapter 6 guidelines: avoiding creation of redundant objects, using memory-friendly data structures, and optimizing list rendering with LazyColumn. These improvements deliver more efficient composable recycling, reduce memory allocations, improve scalability for large lists, and ensure smoother scrolling with fewer dropped frames.
 
 
-## Features Implementation:
+# 3. Features Implementation:
+Implemented Features Supporting the Value
+
+The following app features reinforce our core value proposition:
+
+- Notification Center: Keeps users engaged with updates on ratings, reactions, and discussions.
+- Create News: Allows users to introduce their own articles, fostering diverse perspectives.
+- Bookmarks and History: Help users track important content and revisit past reading.
+- URL Sharing: Encourages collaborative knowledge exchange.
+- Search Engine with Caching: Provides fast access to topics and offline usability.
+- Night Mode: Improves comfort and long-term engagement.
+- Persistent Session: Ensures seamless and continuous access to the platform.
+
+
 
 ### Kotlin:
 
@@ -223,5 +224,10 @@ Implemented by Jose Botello:
 * Bookmarks: Now the user can save the news that likes the most! On the profile screen can check the news that have saved in the bookmarks. Can access back to them and delete his bookmarks too.
 * Micro Optimization: Better optimization. Explained above
 * BQ: #1 Can users make their experience more comfortable by customizing the app appearance?
+
+
+
+
+
 
 ## Ethics Video:
