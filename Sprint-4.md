@@ -224,4 +224,4 @@ Implemented by Jose Botello:
 * Micro Optimization: Better optimization. Explained above
 * BQ: #1 Can users make their experience more comfortable by customizing the app appearance?
 
-### Ethics Video:
+## Ethics Video:
