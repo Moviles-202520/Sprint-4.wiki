@@ -223,3 +223,5 @@ Implemented by Jose Botello:
 * Bookmarks: Now the user can save the news that likes the most! On the profile screen can check the news that have saved in the bookmarks. Can access back to them and delete his bookmarks too.
 * Micro Optimization: Better optimization. Explained above
 * BQ: #1 Can users make their experience more comfortable by customizing the app appearance?
+
+### Ethics Video:
